@@ -61,6 +61,7 @@
 * [Topaz](https://github.com/topazproject/topaz) : A high performance ruby, written in RPython
 * [grubby](https://github.com/grubby/grubby) : Grubby is an experimental ruby written in Golang
 * [erruby](https://github.com/johnlinvc/erruby) : ruby on erlang
+* TruffleRuby (https://github.com/oracle/truffleruby) : A high performance implementation of the Ruby programming language. Built on the GraalVM by Oracle Labs. 
 * ... (possibly more can be added)
 
 
